@@ -5,12 +5,15 @@
 
 body{
     font-family: "Poppins", sans-serif;
+    background-image: linear-gradient(to bottom , rgb(203, 8, 242),rgb(249, 6, 79));
 }
 
 .navbar{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background-color: black;
+    color: white;
     padding: 10px;
     box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
 }
@@ -22,12 +25,12 @@ body{
  
 .navbar-links a{
     text-decoration: none;
-    color: #1d232c;
+    color: #ffffff;
 }
 
 .navbar-links a:hover{
     text-decoration: underline;
-    color: #1d232c;
+    color: #918f8f;
 }
 
 .navbar-menu-toggle{
@@ -109,13 +112,24 @@ body{
 
 .Contact button{
     display: block;
-    background-color: blue;
+    background-color: rgb(9, 9, 9);
     color: #f2f4f7;
     text-shadow: #f2f4f7;
-    border: none;
+    border: 1px solid;
+    border-left-color: white;
+    border-top-color: white;
+    border-bottom-color: grey;
+    border-right-color: grey;
     padding: 10px;
     border-radius: 5px;
     margin-left: 20px;
+}
+
+.Contact button:active{
+    border-top-color: grey;
+    border-left-color: grey;
+    border-bottom-color: white;
+    border-right-color: white;
 }
 /* Header*/
 
@@ -178,6 +192,13 @@ body{
     position: relative;
     flex:grid; 
     flex-basis: 20%;
+    width: 300px;
+    height: 300px;
+}
+
+.new-arrival-container:hover{
+    border: 3px solid black;
+    
 }
 
 .new-arrival-button{
@@ -188,10 +209,24 @@ body{
     margin-top: 10px;
     color: #1d232c;
     position: absolute;
-    top: 50%;
-    left: 18%;
+    top: 40%;
+    left: 30%;
     border-radius: 10px;
-    border: none;
+    border: 1px solid;
+    border-left-color: black;
+    border-top-color: black;
+    border-bottom-color: white;
+    border-right-color: white;
+}
+.new-arrival-button:hover{
+    color: white;
+    background-color: black;
+}
+.new-arrival-button:active{
+    border-left-color: white;
+    border-top-color: white;
+    border-bottom-color: black;
+    border-right-color: black;
 }
 
 .news{
@@ -250,15 +285,28 @@ body{
 
 .products{
     padding: 20px;
-    display: flex;
-    gap:10px;
-    flex-wrap: wrap;
-    justify-content: space-between; 
+    display: grid;
+    grid-template-columns:  23% 23% 23%;
+    
+    
 }
 
-.products-box{
+.product-box{
     text-align: center;
     flex-basis: 20%;
+    border: 2px solid white;
+    background-color: white;
+    color: black; 
+    margin-bottom: 20px;
+    width: 330px;
+    height: 350px;
+}
+
+.product-box:hover{
+    border: 2px solid white;
+    background-color: black;
+    color: white;
+
 }
 
 .products img{
@@ -269,9 +317,6 @@ body{
     
 }
 
-.products p{
-    margin-left: 120px;
-}
 
 /* Media Query*/
 
