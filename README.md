@@ -1,2 +1,2 @@
-# Nostra-E-commerce-project
+# E-commerce-project
 In this project contains the html,css and javascripts and this is an responsive web design
